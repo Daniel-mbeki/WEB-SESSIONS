@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Lists, Images, Tables & Forms</title>
+</head>
+<body>
+    <h2>HTML Lists.</h2>
+    <h3>Ordered Lists</h3>
+    <ol type="I" start="10"> // usig type altribute
+        <li>Dan Ice</li>
+        <li>Frorence Kioko</li>
+        <li>Mbeki Mutua</li>
+        <li>Nick Spitz</li>
+        <li>Cheche Daniel</li>
+    </ol>
+    <h3>Un-ordered Lists</h3>
+    <ul type="square"> //default is disc also circle
+        <li>January</li>
+        <li>February</li>
+        <li>March</li>
+        <li>April</li>
+        <li>May</li>
+    </ul>
+    <h3>Definition Lists</h3> // To display terms and give their discriptions:
+    <dl>
+        <dt>FBI</dt> // defination term
+        <dd>Federal Bureau of Investigations</dd> // definition description
+        <dt>HTML</dt>
+        <dd>Hyper Text Markup Language</dd>
+        <dt>SQL</dt>
+        <dd>Structured Query Language</dd>
+    </dl>
+    <h2>HTML Images</h2>
+    <img src="Ford1.png" alt="Image of Ford car" height="600" width="1000">
+    <img src="Ford2.png" alt="There is image here" height="600" width="600">
+    <h2>HTML Tables</h2>
+    <table border="1">
+        <caption>Exam Results</caption>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>English</th>
+                <th>Math</th>
+                <th>Science</th>
+                <th>Geography</th>
+                <th>History</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Dan Ice</td>
+                <td>80</td>
+                <td>70</td>
+                <td>90</td>
+                <td>60</td>
+                <td>76</td>
+            </tr>
+            <tr>
+                <td>Cheche Daniel</td>
+                <td>80</td>
+                <td>70</td>
+                <td>90</td>
+                <td>60</td>
+                <td>76</td>    
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th>Name</th>
+                <th>English</th>
+                <th>Math</th>
+                <th>Science</th>
+                <th>Geography</th>
+                <th>History</th>
+            </tr>
+        </tfoot>
+    </table>
+    <h3>HTML Forms</h3>
+    <form action="" method=""> // action altribute defines where the form data is transmited for storage and method specifies how that data will be transmited
+        <label for="full_name">Full Names:</label>
+        <input type="text" id="full_name" name="full_name" placeholder="Enter your full name here" requared> //id altribute identify the element within the web page, name altribute identify the data when is transmited and  placeholder provides a hint to user of what to enter
+        <br><br>
+        <label for="gender">Gender</label>
+        <input type="radio" name="gender" value="Male">Male
+        <input type="radio" name="gender" value="Female">Female
+        <br><br>
+        <label for="languages">Languages</label>
+        <input type="checkbox" name="languages" values="English">English
+        <input type="checkbox" name="languages" values="Germany">Germany
+        <input type="checkbox" name="languages" values="French">French
+        <br><br>
+        <label for="country">Country</label>
+        <select name="country" id="country">
+            <option>--Select Country--</option>
+            <option value="Kenya">Kenya</option>
+            <option value="South Africa">South Africa</option>
+            <option value="Namibia">Namibia</option>
+            <option value="Tanzania">Tanzania</option>
+            <option value="Rwanda">Rwanda</option>
+            <option value="Nigeria">Nigeria</option>
+            <option value="Ghana">Ghana</option>
+        </select>  
+        <br><br>
+        <input type="Submit" value="Register">
+        <button type="reset">Cancel</button>
+    </form>
+</body>
+</html>

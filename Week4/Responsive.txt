@@ -1,0 +1,21 @@
+1. View Port Meta Tag
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+2. Fluid Layouts
+.container {
+    width: 100%;
+}
+
+3. Flexible Imanges
+img {
+    max-width: 100%
+    height: auto;
+}
+
+4. Media Queries
+@media only screen and (max-width:600px) {
+    body {
+        background-color: lightblue;
+    }
+}
+

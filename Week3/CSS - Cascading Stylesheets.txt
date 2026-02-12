@@ -1,0 +1,63 @@
+CSS - Cascading Stylesheets
+
+selector 
+declaration block => property-value pairs
+
+p {
+   property: value; 
+   property: value;
+   property: value;
+   property: value;
+}
+
+property - what you want to style
+value - how you want to style
+eg
+colour:red;
+font-size : 20px;
+
+eg
+
+p{
+    color: blue;
+    font-size: 10px;
+}
+
+// How to select element you want to style in web page
+
+Selector => way of targeting html elements to style
+
+1. Universal Selector (*) - all elements
+eg 
+* {.......define styles}
+
+2. Element Selector  - elements of specific type
+form {.....define styles}
+ul {.....define styles}
+tables {.....define styles}
+ol {.....define styles}
+
+3. id Selector  use (#) - one specific element
+<img id="cover-image" scr="" alt=""
+#cover-image {.....define style}
+
+4. class Selector (.) - diffrent types of element (unreleated)
+<div class="main-layout"></div> a container,group and structure other html elements
+<section class="main-layout"></section> group related items
+.main-layout {.....define style}
+
+5. group Selector
+a, p, h1, h2, h3 {......define style}
+
+margin - space outside an element border; between  the border and other elements
+padding - space inside an element; between the border and the elements content
+
+1. single
+marging: 10px; -> all round the element
+
+2. double
+padding: 10px 15px -> top+bottom, left+right
+
+3. Four
+margin: 0 20px 15px 10px; -> top,right,bottom,left
+

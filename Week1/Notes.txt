@@ -1,0 +1,16 @@
+    HTML Elements => tags, attributes and content
+
+    Tags - <>
+    Opening tag <tagname>
+    Closing tag </tagname>
+    eg 
+
+    <p> ......Content goes here:::</p>
+
+    <img> - self closing tag / void elements
+
+    Attribute - provide additional info about the element
+eg
+<p id="hello_pragraph"></p>
+
+Semantic html elements -clearly describe their purpose/meaning 

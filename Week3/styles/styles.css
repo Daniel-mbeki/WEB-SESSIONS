@@ -1,0 +1,24 @@
+.tbl-data{
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 18px;
+    text-align: left;
+}
+th,td{
+    border: 1px solid black;
+}
+
+th{
+    background-color: gray;
+    color: white;
+}
+
+footer{
+    width: 100%;
+    background-color: gray;
+    position: absolute;
+    bottom: 0;
+    color: white;
+    text-align: center ;
+    grid-template-rows: ;
+}

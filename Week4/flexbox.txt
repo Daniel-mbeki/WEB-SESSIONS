@@ -1,0 +1,16 @@
+1. Flexbox - Flexible Box Layout
+display: flex; /* activates flexbox */
+flex-direction: row, column, row-reverse, column-reverse /* define the direction of flexbox layout */
+justify-content: /* aligns content horizontally */
+align-item: /* aligns content vertically */
+flex-wrap: /* wraps content to next line if it doesn't fit in one line */
+gap: /* space between items */
+flex-grow: /* allows items to grow and take up available space */
+
+2. Grid Layout
+display: grid; /* activates grid layout */ 
+grid-template-columns: - defines columns in grid and their sizes
+grid-templete-rows: - defines rows in grid and their sizes
+gap/row-gap/column-gap: - space between items in grid
+grid-templete-areas: - defines areas in grid layout
+justify-items: - aligns items horizontally in grid
